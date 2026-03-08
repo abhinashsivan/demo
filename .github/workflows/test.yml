@@ -1,0 +1,16 @@
+name: Test Pipeline
+on: workflow_dispatch
+jobs:
+  Greet:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Greeter
+        run: echo "Hi "
+  Test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get Code
+        uses: actions/checkout@v3
+      - name: Build
+        run: ./gradlew test
+      

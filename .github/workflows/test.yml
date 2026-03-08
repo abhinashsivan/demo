@@ -7,6 +7,7 @@ jobs:
       - name: Greeter
         run: echo "Hi "
   Test:
+    needs: [Greet]
     runs-on: ubuntu-latest
     steps:
       - name: Get Code
